@@ -1,0 +1,6 @@
+interface:
+  display_name: "Diff and Security Auditor"
+  short_description: "Run stage 08-audit with deterministic Python validation."
+  default_prompt: "Execute diff-and-security-auditor and validate outputs with audit_diff_guard.py."
+policy:
+  allow_implicit_invocation: true

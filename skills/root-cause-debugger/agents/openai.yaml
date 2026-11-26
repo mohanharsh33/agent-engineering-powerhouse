@@ -1,0 +1,6 @@
+interface:
+  display_name: "Root Cause Debugger"
+  short_description: "Run stage 06-debug with deterministic Python validation."
+  default_prompt: "Execute root-cause-debugger and validate outputs with isolate_repro_check.py."
+policy:
+  allow_implicit_invocation: true

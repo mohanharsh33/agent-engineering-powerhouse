@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skill Schema Auditor"
+  short_description: "Run stage meta-spec with deterministic Python validation."
+  default_prompt: "Execute skill-schema-auditor and validate outputs with audit_skill_frontmatter.py."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Regression Test Harness"
+  short_description: "Run stage 07-regression with deterministic Python validation."
+  default_prompt: "Execute regression-test-harness and validate outputs with verify_test_suite.py."
+policy:
+  allow_implicit_invocation: true

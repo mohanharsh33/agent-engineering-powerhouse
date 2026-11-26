@@ -1,0 +1,6 @@
+interface:
+  display_name: "Parallel Task Dispatcher"
+  short_description: "Run stage 04-dispatch with deterministic Python validation."
+  default_prompt: "Execute parallel-task-dispatcher and validate outputs with check_file_locks.py."
+policy:
+  allow_implicit_invocation: true

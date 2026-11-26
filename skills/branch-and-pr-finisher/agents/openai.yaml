@@ -1,0 +1,6 @@
+interface:
+  display_name: "Branch and PR Finisher"
+  short_description: "Run stage 10-finish with deterministic Python validation."
+  default_prompt: "Execute branch-and-pr-finisher and validate outputs with check_git_cleanliness.py."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 01 Task Frame",
+  "type": "object",
+  "required": [
+    "task_id",
+    "summary",
+    "route",
+    "allowed_paths",
+    "acceptance_criteria",
+    "non_goals"
+  ],
+  "additionalProperties": false
+}

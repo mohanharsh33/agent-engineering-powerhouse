@@ -1,0 +1,6 @@
+interface:
+  display_name: "Evidence Verified Release"
+  short_description: "Run stage 09-release with deterministic Python validation."
+  default_prompt: "Execute evidence-verified-release and validate outputs with verify_release_evidence.py."
+policy:
+  allow_implicit_invocation: true

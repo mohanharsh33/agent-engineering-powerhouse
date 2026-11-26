@@ -1,0 +1,6 @@
+interface:
+  display_name: "Git Worktree Isolator"
+  short_description: "Run stage 02-worktree with deterministic Python validation."
+  default_prompt: "Execute git-worktree-isolator and validate outputs with worktree_check.py."
+policy:
+  allow_implicit_invocation: true

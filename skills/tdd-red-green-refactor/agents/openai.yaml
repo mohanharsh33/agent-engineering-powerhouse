@@ -1,0 +1,6 @@
+interface:
+  display_name: "TDD Red-Green-Refactor"
+  short_description: "Run stage 05-tdd with deterministic Python validation."
+  default_prompt: "Execute tdd-red-green-refactor and validate outputs with verify_tdd_sequence.py."
+policy:
+  allow_implicit_invocation: true

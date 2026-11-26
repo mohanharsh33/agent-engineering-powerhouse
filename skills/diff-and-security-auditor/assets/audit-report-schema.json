@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 08 Diff and Security Audit Report",
+  "type": "object",
+  "required": [
+    "status",
+    "files_scanned",
+    "blocking_findings"
+  ],
+  "additionalProperties": false
+}

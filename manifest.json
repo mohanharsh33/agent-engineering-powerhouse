@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "agent-engineering-powerhouse",
+  "maintainer": "Harsh Mohan (mohanharsh33)",
+  "license": "MIT",
+  "spec": "agentskills.io",
+  "packs": [
+    {
+      "id": "core-engineering-workflow",
+      "name": "Core Engineering Workflow",
+      "skills": [
+        {
+          "name": "scope-and-frame",
+          "path": "skills/scope-and-frame",
+          "stage": "01-frame",
+          "has_script": true,
+          "has_schema": true,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "blueprint-architecture",
+          "path": "skills/blueprint-architecture",
+          "stage": "03-plan",
+          "has_script": true,
+          "has_schema": true,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "tdd-red-green-refactor",
+          "path": "skills/tdd-red-green-refactor",
+          "stage": "05-tdd",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "root-cause-debugger",
+          "path": "skills/root-cause-debugger",
+          "stage": "06-debug",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "artifact-contract-checker",
+          "path": "skills/artifact-contract-checker",
+          "stage": "meta-chain",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        }
+      ]
+    },
+    {
+      "id": "execution-and-isolation",
+      "name": "Execution and Isolation",
+      "skills": [
+        {
+          "name": "git-worktree-isolator",
+          "path": "skills/git-worktree-isolator",
+          "stage": "02-worktree",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "parallel-task-dispatcher",
+          "path": "skills/parallel-task-dispatcher",
+          "stage": "04-dispatch",
+          "has_script": true,
+          "has_schema": true,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "branch-and-pr-finisher",
+          "path": "skills/branch-and-pr-finisher",
+          "stage": "10-finish",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        }
+      ]
+    },
+    {
+      "id": "quality-and-release",
+      "name": "Quality and Release",
+      "skills": [
+        {
+          "name": "regression-test-harness",
+          "path": "skills/regression-test-harness",
+          "stage": "07-regression",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "diff-and-security-auditor",
+          "path": "skills/diff-and-security-auditor",
+          "stage": "08-audit",
+          "has_script": true,
+          "has_schema": true,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "evidence-verified-release",
+          "path": "skills/evidence-verified-release",
+          "stage": "09-release",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        },
+        {
+          "name": "skill-schema-auditor",
+          "path": "skills/skill-schema-auditor",
+          "stage": "meta-spec",
+          "has_script": true,
+          "has_schema": false,
+          "has_openai_yaml": true
+        }
+      ]
+    }
+  ]
+}

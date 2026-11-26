@@ -1,0 +1,6 @@
+interface:
+  display_name: "Blueprint Architecture"
+  short_description: "Run stage 03-plan with deterministic Python validation."
+  default_prompt: "Execute blueprint-architecture and validate outputs with check_plan_tasks.py."
+policy:
+  allow_implicit_invocation: true

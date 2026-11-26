@@ -1,0 +1,6 @@
+interface:
+  display_name: "Artifact Contract Checker"
+  short_description: "Run stage meta-chain with deterministic Python validation."
+  default_prompt: "Execute artifact-contract-checker and validate outputs with verify_artifact_chain.py."
+policy:
+  allow_implicit_invocation: true

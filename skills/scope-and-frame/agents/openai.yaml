@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scope and Frame"
+  short_description: "Run stage 01-frame with deterministic Python validation."
+  default_prompt: "Execute scope-and-frame and validate outputs with validate_frame.py."
+policy:
+  allow_implicit_invocation: true
